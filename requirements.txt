@@ -1,0 +1,13 @@
+# Combined dependencies for every script in scripts/. Individual scripts
+# only need a subset — see each script's doc in docs/ for specifics — but
+# installing everything here is simplest for trying them all out.
+#
+# rembg[cli] installs its `rembg` command-line entry point, which
+# convert_to_transparent.py shells out to directly. The [cpu] extra is
+# intentional: background removal isn't performance-critical enough to be
+# worth chasing a matching CUDA Toolkit install for GPU acceleration — if
+# you want GPU support, swap this for rembg[gpu,cli] yourself and make sure
+# your onnxruntime-gpu / CUDA versions line up.
+requests>=2.31
+Pillow>=10.0
+rembg[cpu,cli]>=2.0

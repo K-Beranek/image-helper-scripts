@@ -1,0 +1,6 @@
+file_name,output_file_name,scale,target_width,target_height,crop,crop_padding,remove_background
+landing_pad_v1.png,landing_pad.png,,512,512,no,,yes
+forge_v3.png,forge.png,25,,,no,,yes
+hab_module_v2.png,hab_module.png,,,300,yes,8,yes
+comms_tower_v1.png,comms_tower.png,,,,yes,8,yes
+already_transparent_asset.png,already_transparent_asset.png,,400,,no,,no

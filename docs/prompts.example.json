@@ -1,0 +1,49 @@
+{
+  "fragments": {
+    "view": ["top-down view", "dutch angle", "three-point perspective"],
+    "keyword1": ["extraterrestrial landing zone", "abandoned moon base", "asteroid base"]
+  },
+  "defaults": {
+    "negative_prompt": "characters, people, text, watermark, signature, logo, frame, border, vignette, UI elements, low quality, blurry, jpeg artifacts, planet, horizon, ground",
+    "steps": 10,
+    "sampler_name": "DPM++ 2M Karras",
+    "cfg_scale": 7,
+    "width": 1024,
+    "height": 1024
+  },
+  "prompts": [
+    {
+      "name": "landing-zone-variations",
+      "prompt": "[view], sci-fi RTS game background, wide shot, [keyword1]",
+      "count": 4
+    },
+    {
+      "name": "nebula-contested",
+      "prompt": "dense nebula clouds and distant star clusters, seamless tileable texture, top-down space RTS game background, painterly digital art, desaturated ash-grey and sickly green tones, low contrast, derelict and cold, no characters, no text, no logo, no watermark, no border, wide shot, deep space",
+      "count": 15
+    },
+    {
+      "name": "nebula-transitional",
+      "prompt": "dense nebula clouds and distant star clusters, seamless tileable texture, top-down space RTS game background, painterly digital art, muted tones with a few warm work-light accents rising, moderate contrast, being reclaimed, no characters, no text, no logo, no watermark, no border, wide shot, deep space",
+      "count": 15
+    },
+    {
+      "name": "nebula-restored",
+      "prompt": "dense nebula clouds and distant star clusters, seamless tileable texture, top-down space RTS game background, painterly digital art, warm amber and cyan faction-light accents, high contrast, vivid and reclaimed, no characters, no text, no logo, no watermark, no border, wide shot, deep space",
+      "count": 15
+    },
+    {
+      "name": "derelict-station",
+      "prompt": "abandoned space station silhouette, broken hull plating, dark windows, top-down space RTS game background element, painterly digital art, desaturated cold tones, dead and forgotten, no characters, no text, no logo, no watermark, no border",
+      "count": 20,
+      "width": 768,
+      "height": 768
+    },
+    {
+      "name": "derelict-station-large",
+      "prompt": "abandoned space station silhouette, broken hull plating, dark windows, top-down space RTS game background element, painterly digital art, desaturated cold tones, dead and forgotten, no characters, no text, no logo, no watermark, no border",
+      "count": 20
+    }
+
+  ]
+}

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editors / OS cruft
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Scratch space for trying the scripts out (see the example commands in
+# docs/) — everything in here is throwaway and never committed. The folder
+# itself stays in the repo via scratch/.gitkeep so it exists right after a
+# fresh clone.
+scratch/*
+!scratch/.gitkeep
